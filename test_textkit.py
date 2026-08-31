@@ -29,6 +29,12 @@ class TestCountVowels(unittest.TestCase):
     def test_all_consonants(self):
         self.assertEqual(count_vowels("rhythm"), 0)
 
+    def test_empty_string(self):
+        self.assertEqual(count_vowels(""), 0)
+
+    def test_no_letters(self):
+        self.assertEqual(count_vowels("1234!?"), 0)
+
 
 if __name__ == "__main__":
     unittest.main()
